@@ -1,0 +1,133 @@
+/* TAXI TAM KY - responsive stylesheet */
+:root{--navy:#101d2b;--navy2:#172b3d;--orange:#f5a623;--orange2:#ffbd4a;--ink:#1b2835;--muted:#697784;--cream:#f7f6f2;--white:#fff;--line:#e8e9e7;--font:'Be Vietnam Pro',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--font);color:var(--ink);line-height:1.7;background:#fff}
+a{text-decoration:none;color:inherit}
+.container{width:min(1160px,calc(100% - 48px));margin:auto}
+.topbar{background:var(--navy);color:#d4dce3;font-size:11px;letter-spacing:.04em}
+.topbar-inner{height:36px;display:flex;align-items:center;justify-content:space-between}
+.header{height:86px;background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 5px 25px #101d2b0b}
+.nav-wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.brand-mark{width:45px;height:45px;background:var(--orange);border-radius:13px;color:var(--navy);font-weight:800;font-size:27px;display:grid;place-items:center;position:relative}
+.brand-mark span{font-size:15px;position:absolute;right:-7px;bottom:-4px}
+.brand-copy{display:flex;flex-direction:column;line-height:1.3}
+.brand-copy strong{font-size:15px;letter-spacing:.08em;color:var(--navy)}
+.brand-copy small{font-size:9px;letter-spacing:.2em;color:#8a9299;font-weight:700}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{font-size:12px;font-weight:600;color:#53606c;transition:.2s}
+.nav a:hover,.nav a.active{color:#d88b0b}
+.header-call{display:flex;align-items:center;gap:10px;background:#fff8e9;border:1px solid #f6e4bf;padding:9px 15px;border-radius:9px;color:var(--navy)}
+.header-call>span:first-child{font-size:21px;color:#dc920e}
+.header-call span:last-child{display:flex;flex-direction:column;line-height:1.4}
+.header-call small{font-size:9px;color:#8b795c}.header-call strong{font-size:14px}
+.menu-toggle{display:none;border:0;background:none;font-size:25px;color:var(--navy);cursor:pointer}
+.hero{min-height:690px;position:relative;color:#fff;background:var(--navy) url('../assets/images/hero-taxi.jpg') center/cover no-repeat;overflow:hidden}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,22,34,.96) 0%,rgba(9,22,34,.86) 47%,rgba(9,22,34,.32) 100%)}
+.hero-content{position:relative;z-index:1;min-height:620px;display:flex;align-items:center;justify-content:space-between;gap:50px;padding-top:55px;padding-bottom:40px}
+.hero-text{max-width:650px}
+.eyebrow,.section-tag{font-size:10px;font-weight:800;letter-spacing:.2em;color:#d98d0c;display:inline-flex;align-items:center;gap:10px}
+.eyebrow i,.card-available i{width:7px;height:7px;border-radius:50%;background:#62c68c;display:inline-block;box-shadow:0 0 0 5px #62c68c25}
+.hero h1{font-size:clamp(42px,5.4vw,68px);line-height:1.2;letter-spacing:-.055em;margin:22px 0}
+h1 em,h2 em{font-style:normal;color:var(--orange)}
+.hero-text>p{max-width:530px;color:#c2ccd4;font-size:14px;line-height:1.9}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 21px;border-radius:5px;font-size:11px;font-weight:800;letter-spacing:.05em;transition:.2s}
+.btn-primary{background:var(--orange);color:var(--navy);box-shadow:0 9px 25px #f5a62325}
+.btn-primary:hover{background:var(--orange2);transform:translateY(-2px)}
+.btn-outline{border:1px solid #ffffff55;color:#fff}.btn-outline:hover{border-color:var(--orange);color:var(--orange)}
+.hero-trust{display:flex;gap:40px;margin-top:48px}
+.hero-trust div{display:flex;flex-direction:column;border-left:2px solid var(--orange);padding-left:13px}
+.hero-trust strong{font-size:22px;color:#fff}.hero-trust small{font-size:10px;color:#aab7c2}
+.hero-note{display:block;margin-top:14px;color:#81909d;font-size:9px}
+.hero-card{width:270px;flex-shrink:0;background:#fff;color:var(--ink);padding:28px;border-radius:8px;box-shadow:0 20px 60px #0004;margin-right:10px}
+.card-icon{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#fff3d9;font-size:25px;margin-bottom:18px}
+.card-kicker{font-size:9px;letter-spacing:.18em;color:#c18314;font-weight:800}
+.hero-card h3{font-size:21px;margin:5px 0}
+.hero-card p{font-size:11px;color:var(--muted);line-height:1.8}
+.card-phone{display:block;background:var(--navy);color:var(--orange);text-align:center;padding:13px 8px;border-radius:4px;font-size:18px;font-weight:800;margin:19px 0 12px}
+.card-available{display:flex;align-items:center;gap:8px;font-size:9px;color:#68747e}
+.card-available i{width:6px;height:6px;box-shadow:none}
+.hero-bottom{position:absolute;bottom:0;left:50%;transform:translateX(-50%);display:flex;justify-content:space-between;border-top:1px solid #ffffff28;padding:17px 0;color:#9eabb6;font-size:9px;letter-spacing:.12em}
+.scroll-hint{color:var(--orange)}
+.section{padding:105px 0}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center}
+.intro-visual{height:450px;position:relative}
+.image-placeholder{background:linear-gradient(135deg,#d7dfe2,#aebdc4);position:relative;overflow:hidden}
+.image-placeholder:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,#152b3c20,#152b3c65)}
+.image-placeholder:after{content:attr(data-label);position:absolute;left:18px;bottom:18px;color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em}
+.image-placeholder span{position:absolute;top:16px;left:18px;color:#fff;font-size:12px;font-weight:800;z-index:1}
+.photo-main{position:absolute;left:0;top:0;width:78%;height:88%;background-image:url('../assets/images/about-main.jpg');background-size:cover;background-position:center}
+.photo-small{position:absolute;right:0;bottom:0;width:42%;height:43%;border:9px solid white;background-image:url('../assets/images/about-driver.jpg');background-size:cover;background-position:center}
+.experience-stamp{position:absolute;right:10px;top:35px;width:105px;height:105px;background:var(--orange);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--navy);border:7px solid white}
+.experience-stamp strong{font-size:28px;line-height:1.1}.experience-stamp small{font-size:8px;font-weight:800;letter-spacing:.08em}
+.intro-copy h2,.section-heading h2,.fleet-copy h2,.contact-panel h2{font-size:clamp(32px,4vw,46px);line-height:1.25;letter-spacing:-.045em;margin:15px 0 20px;color:var(--navy)}
+.intro-copy p{font-size:12px;color:var(--muted);line-height:2;margin-bottom:14px}
+.intro-copy .lead{font-size:15px;color:#334250;font-weight:600}
+.check-list{list-style:none;margin:22px 0}
+.check-list li{font-size:12px;font-weight:600;margin:10px 0;display:flex;align-items:center;gap:12px}
+.check-list li:before{content:"✓";display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#fff1d5;color:#c4810b;font-weight:800}
+.text-link{font-size:11px;font-weight:800;color:#b8790c;border-bottom:1px solid #e8c47e;padding-bottom:7px}
+.text-link span{margin-left:15px}
+.services{background:var(--cream)}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:40px;margin-bottom:42px}
+.section-heading h2{margin-bottom:0}
+.section-heading>p{max-width:350px;font-size:12px;color:var(--muted);line-height:1.9}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.service-card{background:#fff;transition:.25s;box-shadow:0 8px 25px #152b3c08}
+.service-card:hover{transform:translateY(-7px);box-shadow:0 15px 35px #152b3c15}
+.service-photo{height:190px;background-size:cover;background-position:center}
+.service-card:nth-child(1) .service-photo{background-image:url('../assets/images/service-airport.jpg')}
+.service-card:nth-child(2) .service-photo{background-image:url('../assets/images/service-tour.jpg')}
+.service-card:nth-child(3) .service-photo{background-image:url('../assets/images/service-intercity.jpg')}
+.service-card:nth-child(4) .service-photo{background-image:url('../assets/images/service-rental.jpg')}
+.service-body{padding:23px 20px 25px}
+.service-number{font-size:8px;letter-spacing:.15em;color:#c18a2b;font-weight:800}
+.service-body h3{font-size:17px;color:var(--navy);margin:8px 0}
+.service-body p{font-size:10px;color:var(--muted);line-height:1.9;min-height:58px}
+.service-body a{display:flex;justify-content:space-between;margin-top:20px;padding-top:13px;border-top:1px solid var(--line);font-size:10px;font-weight:800;color:#bd7d0d}
+.why{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.why:after{content:"T";position:absolute;right:3%;bottom:-210px;font-size:600px;line-height:1;color:#ffffff06;font-weight:800}
+.light-heading h2{color:#fff}.light-heading>p{color:#aebbc6}
+.benefit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;z-index:1}
+.benefit{padding:22px 25px 18px 0;border-right:1px solid #ffffff22;margin-right:25px;position:relative}
+.benefit:last-child{border:0;margin:0}
+.benefit-icon{display:grid;place-items:center;width:48px;height:48px;border:1px solid #f5a62370;color:var(--orange);font-size:22px;border-radius:50%;margin-bottom:27px}
+.benefit-no{position:absolute;top:25px;right:25px;color:#758391;font-size:10px}
+.benefit h3{font-size:15px;margin-bottom:10px}.benefit p{font-size:10px;color:#aab7c2;line-height:1.9}
+.fleet-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}
+.fleet-copy p{font-size:12px;color:var(--muted);line-height:2;margin:0 0 25px;max-width:420px}
+.fleet-image{height:360px;background-image:url('../assets/images/fleet.jpg');background-size:cover;background-position:center}
+.contact{padding-top:25px}
+.contact-panel{background:var(--orange);padding:55px 65px;display:flex;align-items:center;justify-content:space-between;gap:30px;position:relative;overflow:hidden}
+.contact-panel:after{content:"🚕";position:absolute;right:33%;bottom:-55px;font-size:180px;opacity:.09}
+.contact-panel .section-tag{color:#75500e}
+.contact-panel h2{font-size:36px;margin:12px 0;color:var(--navy)}
+.contact-panel h2 em{color:#fff}
+.contact-panel p{font-size:11px;color:#5f4a27;max-width:440px}
+.contact-actions{display:flex;flex-direction:column;gap:12px;min-width:225px;position:relative;z-index:1}
+.contact-call{display:flex;align-items:center;gap:12px;background:#fff;padding:13px 16px;border-radius:5px;color:var(--navy)}
+.contact-call>span:first-child{font-size:25px}
+.contact-call span:last-child{display:flex;flex-direction:column;line-height:1.5}
+.contact-call small{font-size:8px;letter-spacing:.12em;color:#8c969e}.contact-call strong{font-size:18px}
+.btn-dark{background:var(--navy);color:#fff}.btn-dark:hover{background:#263e53}
+.footer{background:#0b1722;color:#aab5be;padding:70px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:45px;padding-bottom:55px}
+.brand-footer .brand-copy strong{color:#fff}.footer-about p{font-size:10px;line-height:2;max-width:250px;margin-top:20px;color:#8c9aa5}
+.footer h4{font-size:12px;color:#fff;margin-bottom:20px}
+.footer-grid>div:not(:first-child){display:flex;flex-direction:column;align-items:flex-start}
+.footer-grid>div>a,.footer-grid p{font-size:10px;color:#9ba8b2;margin-bottom:10px;line-height:1.8}
+.footer-grid a:hover{color:var(--orange)}
+.copyright{border-top:1px solid #ffffff18;padding:19px 0;display:flex;justify-content:space-between;font-size:9px;color:#71808c}
+.floating-call{position:fixed;right:22px;bottom:22px;z-index:30;width:54px;height:54px;border-radius:50%;background:var(--orange);color:var(--navy);display:grid;place-items:center;font-size:24px;box-shadow:0 6px 22px #0003;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 #f5a62370,0 6px 22px #0003}50%{box-shadow:0 0 0 12px #f5a62300,0 6px 22px #0003}}
+@media(max-width:1000px){.nav{gap:16px}.nav a{font-size:11px}.header-call{padding:8px}.intro-grid{gap:55px}.service-grid{grid-template-columns:repeat(2,1fr)}.service-photo{height:220px}.footer-grid{gap:25px}}
+@media(max-width:760px){
+ .container{width:min(100% - 36px,560px)}.topbar-inner{justify-content:center}.topbar-inner span:last-child{display:none}
+ .header{height:72px}.menu-toggle{display:block;margin-left:auto}.nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:18px 24px 25px;box-shadow:0 15px 20px #0001;flex-direction:column;align-items:stretch;gap:0}.nav.open{display:flex}.nav a{padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.header-call{margin-left:8px}.header-call small{font-size:8px}.header-call strong{font-size:11px}
+ .hero{min-height:790px;background-position:60% center}.hero-shade{background:linear-gradient(90deg,#091622ed,#091622b8)}.hero-content{min-height:730px;display:block;padding-top:75px}.hero-text{max-width:100%}.hero h1{font-size:clamp(39px,10vw,55px)}.hero-text>p{font-size:12px}.hero-trust{gap:22px;margin-top:35px}.hero-trust strong{font-size:18px}.hero-trust small{font-size:8px}.hero-card{display:none}.hero-bottom{font-size:7px;letter-spacing:.06em}.scroll-hint{display:none}
+ .section{padding:75px 0}.intro-grid,.fleet-grid{grid-template-columns:1fr;gap:40px}.intro-visual{height:390px;max-width:520px;width:100%;margin:auto}.intro-copy h2,.section-heading h2,.fleet-copy h2{font-size:36px}.section-heading{display:block}.section-heading>p{margin-top:15px}.service-grid{gap:13px}.service-photo{height:160px}.service-body{padding:17px 14px}.service-body h3{font-size:14px}.service-body p{font-size:9px;min-height:70px}.benefit-grid{grid-template-columns:repeat(2,1fr);row-gap:25px}.benefit{margin-right:15px;padding-right:15px}.benefit:nth-child(2){border:0}.benefit h3{font-size:13px}.fleet-image{height:260px}.contact{padding-top:0}.contact-panel{padding:35px 25px;display:block}.contact-panel h2{font-size:31px}.contact-actions{margin-top:25px;max-width:270px}.contact-panel:after{right:-5px;bottom:90px}
+ .footer-grid{grid-template-columns:repeat(2,1fr);gap:30px}.footer-about{grid-column:1/-1}.copyright{gap:10px;flex-direction:column}
+}
+@media(max-width:420px){.container{width:calc(100% - 30px)}.brand-mark{width:39px;height:39px;font-size:23px}.brand-copy strong{font-size:12px}.brand-copy small{font-size:8px}.header-call{gap:5px;padding:7px}.header-call>span:first-child{font-size:16px}.header-call strong{font-size:10px}.hero-actions{gap:9px}.btn{padding:13px 14px;font-size:9px}.hero-trust{gap:14px}.hero-trust div{padding-left:9px}.intro-visual{height:320px}.service-grid{grid-template-columns:1fr}.service-photo{height:200px}.service-body p{min-height:0}.benefit-grid{grid-template-columns:1fr 1fr}.benefit-icon{margin-bottom:15px}.benefit-no{right:10px}.footer-grid{gap:24px 16px}}
